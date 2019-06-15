@@ -45,16 +45,16 @@
   <dependency>
 	<groupId>io.github.sukgu</groupId>
 	<artifactId>automation</artifactId>
-	<version>0.0.4</version>
+	<version>0.0.6</version>
   <dependency>
   ```
   
   **Gradle**
   ```
-  implementation 'io.github.sukgu:automation:0.0.4'
+  implementation 'io.github.sukgu:automation:0.0.6'
   ```  
   
- You can download the jar file from repository http://central.maven.org/maven2/io/github/sukgu/automation/0.0.4/automation-0.0.4.jar
+ You can download the jar file from repository http://central.maven.org/maven2/io/github/sukgu/automation/0.0.6/automation-0.0.6.jar
   
 ## Selector:
   ###### Examples: 
