@@ -8,11 +8,23 @@
   
   `WebElement findElements(WebElement parent, String cssSelector)` : **use this if you want to find a single elements from parent object DOM**
   
-  `List<WebElement> findElements(WebElement parent, String cssSelector)` : **use this if you want to find all elements from parent object DOM**
+  `List<WebElement> findElements(WebElement parent, String cssSelector)` : **use this if you want to find all elements from parent object DOM.**
   
-  `WebElement getShadowElement(WebElement parent,String selector)` : **use this if you want to find a single element from parent DOM**
+  `WebElement getShadowElement(WebElement parent,String selector)` : **use this if you want to find a single element from parent DOM.**
   
-  `List<WebElement> getAllShadowElement(WebElement parent,String selector)` : **use this if you want to find all elements from parent DOM**
+  `List<WebElement> getAllShadowElement(WebElement parent,String selector)` : **use this if you want to find all elements from parent DOM.**
+
+  `WebElement getParentElement(WebElement element)` : **use this to get the parent element if web element.**
+  
+  `List<WebElement> getChildElements(WebElement parent)` : use this to get all the child elements of parent element.
+  
+  `List<WebElement> getSiblingElements(WebElement element)` : **use this to get all adjacent (sibling) elements.**
+  
+  `WebElement getSiblingElement(WebElement element, String selector)` : **use this to get adjacent(sibling) element using css selector.**
+  
+  `WebElement getNextSiblingElement(WebElement element)` : **use this to get next adjacent(sibling) element.**
+  
+  `WebElement getPreviousSiblingElement(WebElement element)` : **use this to get previous adjacent(sibling) element.**
   
   `boolean isVisible(WebElement element)` : **use this if you want to find visibility of element**
   
@@ -45,16 +57,16 @@
   <dependency>
 	<groupId>io.github.sukgu</groupId>
 	<artifactId>automation</artifactId>
-	<version>0.0.6</version>
+	<version>0.0.9</version>
   <dependency>
   ```
   
   **Gradle**
   ```
-  implementation 'io.github.sukgu:automation:0.0.6'
+  implementation 'io.github.sukgu:automation:0.0.9'
   ```  
   
- You can download the jar file from repository http://central.maven.org/maven2/io/github/sukgu/automation/0.0.6/automation-0.0.6.jar
+ You can download the jar file from repository http://central.maven.org/maven2/io/github/sukgu/automation/0.0.9/automation-0.0.9.jar
   
 ## Selector:
   ###### Examples: 
