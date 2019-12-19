@@ -1,55 +1,55 @@
 ## Methods:
+  `WebElement findElement(String cssSelector)` : use this method if want single element from DOM
 
-***
-
-  `WebElement findElement(String cssSelector)` : **use this method if want single element from DOM**
-
-  `List<WebElement> findElements(String cssSelector)` : **use this if you want to find all elements from DOM**
+  `List<WebElement> findElements(String cssSelector)` : use this if you want to find all elements from DOM
   
-  `WebElement findElements(WebElement parent, String cssSelector)` : **use this if you want to find a single elements from parent object DOM**
+  `WebElement findElement(WebElement parent, String cssSelector)` : use this if you want to find a single elements from parent object DOM
   
-  `List<WebElement> findElements(WebElement parent, String cssSelector)` : **use this if you want to find all elements from parent object DOM.**
+  `List<WebElement> findElements(WebElement parent, String cssSelector)` : use this if you want to find all elements from parent object DOM
   
-  `WebElement getShadowElement(WebElement parent,String selector)` : **use this if you want to find a single element from parent DOM.**
+   `void setImplicitWait(int seconds)` : use this method for implicit wait, will only work with **findElement(String cssSelector)** and **findElement(WebElement parent, String cssSelector)** method
+    
+   `void setExplicitWait(int seconds, int pollingTime) throws Exception` : use this method for explicit wait, will only work with **findElement(String cssSelector)** and **findElement(WebElement parent, String cssSelector)** method
   
-  `List<WebElement> getAllShadowElement(WebElement parent,String selector)` : **use this if you want to find all elements from parent DOM.**
-
-  `WebElement getParentElement(WebElement element)` : **use this to get the parent element if web element.**
+  `WebElement getShadowElement(WebElement parent,String selector)` : use this if you want to find a single element from parent DOM
+  
+  `List<WebElement> getAllShadowElement(WebElement parent,String selector)` : use this if you want to find all elements from parent DOM
+  
+  `WebElement getParentElement(WebElement element)` : use this to get the parent element if web element.
   
   `List<WebElement> getChildElements(WebElement parent)` : use this to get all the child elements of parent element.
   
-  `List<WebElement> getSiblingElements(WebElement element)` : **use this to get all adjacent (sibling) elements.**
+  `List<WebElement> getSiblingElements(WebElement element)` : use this to get all adjacent (sibling) elements.
   
-  `WebElement getSiblingElement(WebElement element, String selector)` : **use this to get adjacent(sibling) element using css selector.**
+  `WebElement getSiblingElement(WebElement element, String selector)` : use this to get adjacent(sibling) element using css selector.
   
-  `WebElement getNextSiblingElement(WebElement element)` : **use this to get next adjacent(sibling) element.**
+  `WebElement getNextSiblingElement(WebElement element)` : use this to get next adjacent(sibling) element.
   
-  `WebElement getPreviousSiblingElement(WebElement element)` : **use this to get previous adjacent(sibling) element.**
+  `WebElement getPreviousSiblingElement(WebElement element)` : use this to get previous adjacent(sibling) element..
   
-  `boolean isVisible(WebElement element)` : **use this if you want to find visibility of element**
+  `boolean isVisible(WebElement element)` : use this if you want to find visibility of element
   
-  `boolean isChecked(WebElement element)` : **use this if you want to check if checkbox is selected.** 
+  `boolean isChecked(WebElement element)` : use this if you want to check if checkbox is selected 
   
-  `boolean isDisabled(WebElement element)` : **use this if you want to check if element is disabled.**
+  `boolean isDisabled(WebElement element)` : use this if you want to check if element is disabled
   
-  `String getAttribute(WebElement element,String attribute)` : **use this if you want to get attribute like aria-selected and other custom attributes of elements.**
+  `String getAttribute(WebElement element,String attribute)` : use this if you want to get attribute like aria-selected and other custom attributes of elements.
   
-  `void selectCheckbox(String label)` : **use this to select checkbox element using label.**
+  `void selectCheckbox(String label)` : use this to select checkbox element using label.
   
-  `void selectCheckbox(WebElement parentElement, String label)` : **use this to select checkbox element using label.**
+  `void selectCheckbox(WebElement parentElement, String label)` : use this to select checkbox element using label.
   
-  `void selectRadio(String label)` : **use this to select radio element using label.**
+  `void selectRadio(String label)` : use this to select radio element using label.
   
-  `void selectRadio(WebElement parentElement, String label)` : **use this to select radio element from parent DOM using label.**
+  `void selectRadio(WebElement parentElement, String label)` : use this to select radio element from parent DOM using label.
   
-  `void selectDropdown(String label)` : **use this to select dropdown list item using label (use this if only one dropdown is present or loaded on UI).**
+  `void selectDropdown(String label)` : use this to select dropdown list item using label (use this if only one dropdown is present or loaded on UI).
   
-  `void selectDropdown(WebElement parentElement, String label)` : **use this to select dropdown list item from parent DOM using label.**
-
-***
-
+  `void selectDropdown(WebElement parentElement, String label)` : use this to select dropdown list item from parent DOM using label.
   
-### How to use this plugin:
+  `void scrollTo(WebElement element)` : use this to scroll to web element.
+  
+###### How to use this plugin:
   You will have to dependency in your project.
   
   **Maven**
@@ -57,16 +57,17 @@
   <dependency>
 	<groupId>io.github.sukgu</groupId>
 	<artifactId>automation</artifactId>
-	<version>0.0.9</version>
+	<version>0.0.10</version>
   <dependency>
   ```
   
   **Gradle**
   ```
-  implementation 'io.github.sukgu:automation:0.0.9'
-  ```  
+  implementation 'io.github.sukgu:automation:0.0.10'
+  ```
   
- You can download the jar file from repository http://central.maven.org/maven2/io/github/sukgu/automation/0.0.9/automation-0.0.9.jar
+  
+ You can download the jar file from repository http://central.maven.org/maven2/io/github/sukgu/automation/0.0.10/automation-0.0.10.jar
   
 ## Selector:
   ###### Examples: 
@@ -75,9 +76,9 @@
   ```java
     import io.github.sukgu.*;
 	
-    Shadow shadow = new Shadow(driver);
-    WebElement element = shadow.findElement("paper-tab[title='Settings']");
-    List<WebElement> element = shadow.findElements("paper-tab[title='Settings']");
+	Shadow shadow = new Shadow(driver);
+	WebElement element = shadow.findElement("paper-tab[title='Settings']");
+	List<WebElement> element = shadow.findElements("paper-tab[title='Settings']");
     String text = element.getText();
   ```
   for html tag that resides under a shadow-root dom element ``` <input title="The name of the employee"> ```
@@ -85,8 +86,8 @@
   ```java
     import io.github.sukgu.*;
 	
-    Shadow shadow = new Shadow(driver);
-    WebElement element = shadow.findElement("input[title='The name of the employee']");
+	Shadow shadow = new Shadow(driver);
+	WebElement element = shadow.findElement("input[title='The name of the employee']");
     String text = element.getText();
   ```
   for html tag that resides under a shadow-root dom element 
@@ -98,9 +99,19 @@
   You can use this code in your framework to grab the textarea element Object.
   ```java
     import io.github.sukgu.*;
-
-    Shadow shadow = new Shadow(driver);
-    WebElement element = shadow.findElement("properties-page#settingsPage>textarea#textarea");
+	
+	Shadow shadow = new Shadow(driver);
+	WebElement element = shadow.findElement("properties-page#settingsPage>textarea#textarea");
     String text = element.getText();
   ```
   
+  ## Wait: Implicit and Explicit
+If you want to use wait to synchronize your scripts then you should use the implicit or explicit wait feature.
+
+* For Implicit wait, you can use **shadow.setImplicitWait(int seconds)** method.
+* For Explicit wait, you can use **shadow.setExplicitWait(int seconds, int pollingTime)** method.
+
+* In Implicit wait, the driver will wait for at least n seconds as set in **shadow.setImplicitWait(n)**.
+* In Explicit wait, the driver will wait for at max n seconds as set in **shadow.setImplicitWait(n,m)**. In between driver will check for the presence of WebElement every m seconds.
+
+For example code visit [Example Link](https://github.com/sukgu/shadow-automation-selenium/wiki/Examples)
