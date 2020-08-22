@@ -26,10 +26,10 @@ public class ShadowTest {
 		} catch (Exception e) {
 			e.printStackTrace();
 		}
-		WebElement element = shadow.findElement("vt-virustotal-app>div#mainContent>vt-ui-button[data-route='url']");
+		WebElement element = shadow.findElement("home-view#home-view>vt-ui-button[data-route='url']");
 		System.out.println(element.getText());
 		
-		List<WebElement> ele = shadow.findElements("vt-virustotal-app>div#mainContent>vt-ui-button[data-route='url']");
+		List<WebElement> ele = shadow.findElements("home-view#home-view>vt-ui-button[data-route='url']");
 		System.out.println(ele);
 	}
 }
