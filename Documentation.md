@@ -7,9 +7,17 @@
   
   `List<WebElement> findElements(WebElement parent, String cssSelector)` : use this if you want to find all elements from parent object DOM
   
-   `void setImplicitWait(int seconds)` : use this method for implicit wait, will only work with **findElement(String cssSelector)** and **findElement(WebElement parent, String cssSelector)** method
+  `WebElement findElementByXPath(String XPath)` : use this method if want single element from DOM
+
+  `List<WebElement> findElementsByXPath(String XPath)` : use this if you want to find all elements from DOM
+  
+  `WebElement findElementByXPath(WebElement parent, String XPath)` : use this if you want to find a single elements from parent object DOM
+  
+  `List<WebElement> findElementsByXPath(WebElement parent, String XPath)` : use this if you want to find all elements from parent object DOM
+
+  `void setImplicitWait(int seconds)` : use this method for implicit wait, will only work with **findElement(String cssSelector)** and **findElement(WebElement parent, String cssSelector)** method
     
-   `void setExplicitWait(int seconds, int pollingTime) throws Exception` : use this method for explicit wait, will only work with **findElement(String cssSelector)** and **findElement(WebElement parent, String cssSelector)** method
+  `void setExplicitWait(int seconds, int pollingTime) throws Exception` : use this method for explicit wait, will only work with **findElement(String cssSelector)** and **findElement(WebElement parent, String cssSelector)** method
   
   `WebElement getShadowElement(WebElement parent,String selector)` : use this if you want to find a single element from parent DOM
   
@@ -57,17 +65,17 @@
   <dependency>
 	<groupId>io.github.sukgu</groupId>
 	<artifactId>automation</artifactId>
-	<version>0.0.10</version>
+	<version>0.1.0</version>
   <dependency>
   ```
   
   **Gradle**
   ```
-  implementation 'io.github.sukgu:automation:0.0.10'
+  implementation 'io.github.sukgu:automation:0.1.0'
   ```
   
   
- You can download the jar file from repository http://central.maven.org/maven2/io/github/sukgu/automation/0.0.10/automation-0.0.10.jar
+ You can download the jar file from repository http://central.maven.org/maven2/io/github/sukgu/automation/0.1.0/automation-0.1.0.jar
   
 ## Selector:
   ###### Examples: 
