@@ -186,6 +186,12 @@ public class LocalTestPage {
 	@FindElementBy(css = "#inside")
 	List<WebElement> insides;
 	
+	@FindElementBy(xpath = "//body")
+	WebElement bodyByXPath;
+	
+	@FindElementBy(xpath = "//body//div[1]")
+	WebElement divByIndex;
+	
     public LocalTestPage(WebDriver driver) {
     	this.driver = driver;
     	ElementFieldDecorator decorator = new ElementFieldDecorator(new DefaultElementLocatorFactory(driver));
