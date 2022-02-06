@@ -1,9 +1,7 @@
 ## Note:
 
-* 🟩 The XPath takes only double slash for intermediate selections
-* 🟩 It means it only uses the relative search.
 * 🟩 //div[@id='container']//h2[text()='Inside Shadow DOM'] is **correct**
-* 🟥 //div[@id='container']/h2[text()='Inside Shadow DOM'] is **incorrect**
+* 🟩 //div[@id='container']/h2[text()='Inside Shadow DOM'] is **correct**
 * 🟩 For examples on XPath follow the [link](https://github.com/sukgu/shadow-automation-selenium/wiki/Examples-for-XPath-selector)
 
 ## Pages with Shadow DOM:
